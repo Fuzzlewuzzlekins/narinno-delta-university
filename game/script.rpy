@@ -36,10 +36,19 @@ define t_nvl = Character("Tansei", kind=nvl, who_color=character_colors["Tansei"
 
 image ash = "sprites/ash_temp.png"
 image blake = Placeholder("boy")
-image fyorra = "sprites/fyorra_temp.png"
+# image fyorra = "sprites/fyorra_temp.png"
 # image luziim = Placeholder("girl")
 image nyarokhu = Placeholder("boy")
 image rohal = "sprites/rohal_temp.png"
+
+# Fyorra sprites: layered image
+layeredimage fyorra:
+    attribute base1 default:
+        when (neutral or neutral_talk or worried or worried_talk or happy or happy_talk or stern or stern_talk or annoyed or annoyed_talk)
+    attribute base2 default:
+        when (surprised or surprised_talk or thinking or thinking_talk or angry or angry_talk or flustered or flustered_talk or laughing or laughing_talk or smug or smug_talk)
+    group face auto:
+        attribute neutral default
 
 # Karalún sprites: layered image
 layeredimage kara:

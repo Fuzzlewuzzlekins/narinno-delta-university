@@ -813,9 +813,9 @@ label chapter_1_b:
 
     # [SFX: the door swishing open. Sprite: Fyorra’s first appearance. Ey beams.]
 
-    show fyorra at center_1 with dissolve
+    show fyorra happy at center_1 with dissolve
 
-    f "There’s my Nan!"
+    f @ happy_talk "There’s my Nan!"
 
     nn "Fyorraaa!"
 
@@ -826,38 +826,42 @@ label chapter_1_b:
 
     nn "Omigod, it’s so good to see you again!"
 
-    f "You too! And Blake when he gets here."
+    f @ happy_talk "You too! And Blake when he gets here."
 
     nn "For sure. How was the travel? Okay?"
 
-    f "Eh, it was fine? Uneventful.{nw=0.5}"
+    f surprised_talk "Eh, it was fine? Uneventful.{nw=0.5}"
+    show fyorra thinking_talk
     extend " Which is good for a trip, come to think of it."
 
+    show fyorra thinking with dissolve_f
     nn "Ha, fair point."
 
+    show fyorra neutral with dissolve_f
     "She stepped aside and waved behind her, into the apartment."
 
     nn "Oh, please, come on in! Feel free to tuck your stuff anywhere."
 
+    show fyorra happy with dissolve_f
     "Fyorra nodded in gratitude and rolled eir suitcase over the threshold."
 
-    f "Nice place you’ve got here. Puttin’ your parents’ money where your mouth is."
+    f neutral @ neutral_talk "Nice place you’ve got here. Puttin’ your parents’ money where your mouth is."
 
     nn "I… I tried to find a small one! It’s not that much more per month than on-campus 
     housing."
 
     nn "...Though they did send me off with a really nice mattress."
 
-    f "Oooh, a {i}mattress{/i}. How nice? I gotta see this."
+    f smug @ smug_talk "Oooh, a {i}mattress{/i}. How nice? I gotta see this."
 
     nn "Omigod, no, you don’t want to see it, it’s… still on the floor."
 
-    f "No, I simply must see the illustrious Rich Kid Mattress. {i}Especially{/i} if it’s 
+    f @ smug_talk "No, I simply must see the illustrious Rich Kid Mattress. {i}Especially{/i} if it’s 
     still on the floor."
 
     nn "You’re a big meanie."
 
-    f "I’m a curious creature. And you know I love you, right?"
+    f happy @ happy_talk "I’m a curious creature. And you know I love you, right?"
 
     nn "Yeah, I do. You too."
 
@@ -865,21 +869,25 @@ label chapter_1_b:
     nn  "...Is that why you want to look at the bed? Scope it out?"
 
     # [Sprite: confused.] 
-    f "I… what?"
+    f worried_talk "I… what?"
 
+    show fyorra stern_talk with dissolve_f
     nn "Eh?" (multiple=2)
 
     # [Sprite: flustered.] 
     f "Oh, {i}no{/i}, you dirty-minded little—" (multiple=2)
 
-    f "Uh, {i}ahem{/i}. Bed frame aside, do you need any help with unpacking? Boxes, 
-    furniture, hanging stuff on the walls…?"
+    f annoyed_talk "Uh, {i}ahem{/i}.{nw=0.5}"
+    show fyorra neutral_talk
+    extend " Bed frame aside, do you need any help with unpacking? Boxes, furniture, 
+    hanging stuff on the walls…?"
+    show fyorra neutral with dissolve_f
 
     nn "Oh, no, I got it, but thanks! It’s a multi-step process, y’know."
 
     nn "I got Ash to help me with what I have, at least."
 
-    f "Ah, yeah, I was about to ask about that. Puttin’ him right to work, huh?"
+    f surprised @ surprised_talk "Ah, yeah, I was about to ask about that. Puttin’ him right to work, huh?"
 
     nn "Don’t say it like that! I didn’t reboot him to ‘put him to work.’"
 
@@ -888,11 +896,11 @@ label chapter_1_b:
     nn "But it also just kinda, y’know, felt mean to leave him in hibernation any longer. 
     And he’s good company."
 
-    f "Hm."
+    f thinking "Hm."
 
     "What was that loaded pause supposed to mean?"
 
-    f "Hey, Ash! You around?"
+    f neutral @ neutral_talk "Hey, Ash! You around?"
 
     hide fyorra with fadeoutright
 
@@ -1005,10 +1013,10 @@ label chapter_1_b:
     
     show tansei neutral at leftish_3
     show blake at center_1
-    show fyorra at rightish_3
+    show fyorra happy at rightish_3
     with easeinright
 
-    f "Is that the school’s resident choral dork I hear?"
+    f @ happy_talk "Is that the school’s resident choral dork I hear?"
 
     b "Is that the choral dork’s genius friend I hear?"
 
@@ -1016,7 +1024,7 @@ label chapter_1_b:
 
     "Their hug was brief but fierce, with back-pats all around."
 
-    f "You’re as chipper as ever, Blake."
+    f @ happy_talk "You’re as chipper as ever, Blake."
 
     b "And why not? New school term, the weather’s great, I’ve got lovely company… 
     what’s not to like?"
@@ -1034,7 +1042,7 @@ label chapter_1_b:
     "He had chimed in instantly, without missing a beat. Perfectly on brand."
 
     # [Sprite: Fyorra is now singing too.]
-
+    show fyorra smug_talk with dissolve_f
     "Fyorra jumped in a line later, confidently taking a harmony. Show-off."
 
     show bg khamerra_street with dissolve
@@ -1043,6 +1051,7 @@ label chapter_1_b:
     herself to some light beatboxing and body percussion while the other two had their 
     fun."
 
+    show fyorra smug with dissolve_f
     "And they were off down the sidewalk, singing to the street and prancing to the beat 
     like the silly handful of fearless fools they were." 
 
@@ -1050,6 +1059,7 @@ label chapter_1_b:
 
     t happy @ happy_talk "I take it you three will be doing choir again this year."
 
+    show fyorra neutral with dissolve_f
     nn "Yeah, the open one with Professor Achren. He’s great."
 
     t neutral @ neutral_talk "‘The open one,’ meaning…"
@@ -1064,10 +1074,11 @@ label chapter_1_b:
     nn "What?"
 
     # [Sprite: mock offended.]
-    f "Traitor!"
+    f stern @ stern_talk "Traitor!"
 
     b "Come on, I {i}am{/i} a music major! That’d be good to have on my file in senior year."
 
+    show fyorra happy with dissolve_f
     nn "Pff, we’re teasing. Go for it if you want! Forget we said anything."
 
     b "Eh, to be honest, if I had my way, I’d rather do one of the a cappella groups. 
@@ -1075,12 +1086,12 @@ label chapter_1_b:
 
     nn "All student-run, yeah."
 
-    f "Hey, I say don’t let that stop you. If you have fun, who cares if you get a 
+    f neutral @ neutral_talk "Hey, I say don’t let that stop you. If you have fun, who cares if you get a 
     grade?"
 
     b "My sanity, for being in too many performing groups at once?"
 
-    f "Ha, fair."
+    f happy @ happy_talk "Ha, fair."
 
     nn "Hey, Tansei, how about you? Still doing orchestra?"
 
@@ -1089,7 +1100,7 @@ label chapter_1_b:
 
     t neutral @ neutral_talk "Yeah, it’s pleasant. Good pastime."
 
-    f "How about that student-run dance program, CDC? You still doing that?"
+    f neutral @ neutral_talk "How about that student-run dance program, CDC? You still doing that?"
 
     # [Sprite: Tansei looks unusually happy.]
     t happy_talk "Oh, yes! Absolutely. I love getting up and moving around, it’s great exercise."
@@ -1097,7 +1108,7 @@ label chapter_1_b:
     # [Sprite: she tucks her hair back as she speaks brightly.]
     t excited @ excited_talk "And the community is great, it’s all good fun. No scrutiny, just great energy."
 
-    f "That’s awesome. We’ll make sure we come to all your shows."
+    f happy @ happy_talk "That’s awesome. We’ll make sure we come to all your shows."
 
     nn "Yeah, CDC recitals. Tried and true bonding time, eh?"
 
@@ -1120,22 +1131,23 @@ label chapter_1_b:
 
     "Tansei smiled shyly, as best Nanneyo could tell through the onka’s fringe."
 
-    f "Hey, have we picked a place to eat yet? Are we just walking until we see 
+    f surprised @ surprised_talk "Hey, have we picked a place to eat yet? Are we just walking until we see 
     something?"
 
     nn "Oh, hmm. The Evergreen Café is good—"
 
-    f "And totally in the opposite direction from the way we’re walking."
+    f annoyed @ annoyed_talk "And totally in the opposite direction from the way we’re walking."
 
     nn "Ah, shit, you’re right."
 
-    f "...Nan, {i}language{/i}, please—"
+    f stern @ stern_talk "...Nan, {i}language{/i}, please—"
 
     b "Oooh, Kathleen’s Corner! Downtown, kind of near our hotel? {i}Really{/i} good omelets."
 
+    show fyorra neutral with dissolve_f
     nn "Oh, that sounds great! That’s perfect. Are we all in favor?"
 
-    f "Aye!"
+    f happy @ happy_talk "Aye!"
 
     t happy @ happy_talk "I’m in."
 

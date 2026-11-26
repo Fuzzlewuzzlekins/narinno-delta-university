@@ -427,7 +427,7 @@ label chapter_3:
 
     # [Sprite: Blake and Fyorra appear as well.]
     show blake at leftish_3 with dissolve
-    show fyorra at rightish_3 with dissolve
+    show fyorra neutral at rightish_3 with dissolve
 
     "More specifically, she looked to be one of a trio of students who were currently clumped up 
     around the piano on the other side of the room."
@@ -454,7 +454,7 @@ label chapter_3:
 
     b "Kim, was it? Pleasure to meet you."
 
-    f "Same."
+    f happy @ happy_talk "Same."
 
     "Kim shook both their hands in turn. Fyorra’s scaly grip felt a little unsettling, but she 
     tried not to dwell on it."
@@ -468,17 +468,21 @@ label chapter_3:
 
     ki "Kind of, uh, surprised and disappointed we didn’t sing. I was looking forward to it."
 
-    show nanneyo worried with dissolve_f
+    show nanneyo worried 
+    show fyorra worried
+    with dissolve_f
     b "Yeah, Professor Achren has… days when he’s doing better than others, let’s say. We try to 
     be understanding when it happens."
 
-    f "Poor guy’s too stubborn to retire."
+    f @ worried_talk "Poor guy’s too stubborn to retire."
 
     nn stern @ stern_talk "(Hey, be nice within earshot.)"
 
-    f "(Sorry.)"
+    f @ worried_talk "(Sorry.)"
 
-    show nanneyo neutral with dissolve_f
+    show nanneyo neutral 
+    show fyorra neutral
+    with dissolve_f
     b "But hey, all that to say, we feel your pain! You showed up and just wanted to sing, 
     damnit!"
 
@@ -490,9 +494,9 @@ label chapter_3:
     "This was unexpected. Now that she’d mentally surrendered the class period, she had to take 
     a moment to recalibrate."
 
-    f "Well, let’s not be too pushy with the recruitment, now. We’ve hardly even met."
+    f surprised_talk "Well, let’s not be too pushy with the recruitment, now. We’ve hardly even met."
 
-    f "So, how do you and Nan know each other? I’m curious."
+    f neutral @ neutral_talk "So, how do you and Nan know each other? I’m curious."
 
     ki "Oh, she helped me at check-in last week."
 
@@ -522,7 +526,7 @@ label chapter_3:
     b "Depends on how we feel. The former if we feel we need to figure something out, but the 
     personal pieces are more fun, y’know?"
 
-    f "He says that because he likes to test his compositions on us."
+    f smug @ smug_talk "He says that because he likes to test his compositions on us."
 
     "Blake stiffened and tapped a folder under his arm."
 
@@ -532,6 +536,7 @@ label chapter_3:
     show nanneyo laughing with dissolve_f
     "Nanneyo giggled at that."
 
+    show fyorra neutral with dissolve_f
     nn friendly @ friendly_talk "Did you ever follow up on changing your emphasis, like you said? I remember you saying 
     you were considering switching from performance to composition."
 
