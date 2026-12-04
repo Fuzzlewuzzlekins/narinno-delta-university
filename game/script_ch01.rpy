@@ -801,6 +801,7 @@ label chapter_1_b:
     clumsiness, warmed Nanneyo’s heart.{nw=1.0}"
     extend " Or tickled her funny bone, at the very least."
 
+label ch1_brunch:
     # [SFX: a knock at the door.]
 
     "Alas, just as she finished filling her water pitcher, there came a knock."
@@ -877,7 +878,7 @@ label chapter_1_b:
     # [Sprite: flustered.] 
     f "Oh, {i}no{/i}, you dirty-minded little—" (multiple=2)
 
-    f annoyed_talk "Uh, {i}ahem{/i}.{nw=0.5}"
+    f annoyed_talk "Uh, {i}ahem{/i}.{nw=0.8}"
     show fyorra neutral_talk
     extend " Bed frame aside, do you need any help with unpacking? Boxes, furniture, 
     hanging stuff on the walls…?"
@@ -947,18 +948,19 @@ label chapter_1_b:
     # [Sprite: Blake and Tansei appear.]
 
     show tansei happy at leftish_2
-    show blake at rightish_2
+    show blake happy at rightish_2
     with dissolve
 
-    b "Hey hey heyyy!"
+    b @ happy_talk "Hey hey heyyy!"
 
     nn "Hey, yourself!"
 
     # [Sprite: Blake comes close for a hug.]
 
+    show blake laughing with dissolve_f
     "Blake was as enthusiastic a hugger as Nanneyo remembered."
 
-    b "You remember Tansei?"
+    b happy @ happy_talk "You remember Tansei?"
 
     nn "Of course I remember Tansei!"
 
@@ -979,7 +981,7 @@ label chapter_1_b:
 
     "She craned her neck to peek behind the pair, surprised not to see any bags."
 
-    b "Oh, no, we flew in last night. Our stuff’s at the hotel, we’ll go pick it up after 
+    b neutral @ neutral_talk "Oh, no, we flew in last night. Our stuff’s at the hotel, we’ll go pick it up after 
     brunch."
 
     nn "Ohhh, right right right, you’re at a hotel. I forgot."
@@ -993,14 +995,16 @@ label chapter_1_b:
     t neutral @ neutral_talk "I was chaperoning my brother. He’s an incoming freshman, and I wanted to help him 
     move in safely."
 
-    b "And I offered to split the hotel bill, once I heard she had to be in town an extra 
+    b @ gesture neutral_talk "And I offered to split the hotel bill, once I heard she had to be in town an extra 
     day. Seemed only nice."
 
     t happy @ happy_talk "I appreciate it, really."
 
     # [Sprite: Blake slides closer to Tansei for a waist-hold and/or kiss.]
-
-    b "Anytime, darlin’."
+    # show blake at center_1 with ease
+    show blake:
+        ease 0.5 center_1
+    b laughing @ laughing_talk "Anytime, darlin’."
 
     show tansei pensive with dissolve_f
     "Tansei seemed to wince under her boyfriend’s public display of affection." 
@@ -1009,35 +1013,39 @@ label chapter_1_b:
 
     # [Sprite: Fyorra slides in, obliviously smiling.]
 
-    show tansei neutral with dissolve_f
+    show tansei neutral
+    show blake neutral
+    with dissolve_f
     
     show tansei neutral at leftish_3
-    show blake at center_1
-    show fyorra happy at rightish_3
+    show blake neutral at leftish_2
+    show fyorra happy at rightish_3 behind blake
     with easeinright
 
     f @ happy_talk "Is that the school’s resident choral dork I hear?"
 
-    b "Is that the choral dork’s genius friend I hear?"
+    b happy @ happy_talk "Is that the choral dork’s genius friend I hear?"
 
     # [Sprite: Blake and Fyorra slide close to each other briefly, then part.]
-
+    show blake laughing at rightish_2 with ease
     "Their hug was brief but fierce, with back-pats all around."
 
+    show blake neutral at center_1 with ease
     f @ happy_talk "You’re as chipper as ever, Blake."
 
-    b "And why not? New school term, the weather’s great, I’ve got lovely company… 
+    b happy @ gesture happy_talk "And why not? New school term, the weather’s great, I’ve got lovely company… 
     what’s not to like?"
 
     "Nanneyo snickered."
 
-    b "What?"
+    b stern @ stern_talk "What?"
 
     nn "Nothing, you just made me think of that damn Juveemix song."
 
+    show blake neutral with dissolve_f
     nn "{i}Feelin’ alright, feelin’ bright, what’s not to like{/i}"
 
-    b "{i}We’re alike in the light, what’s not to like{/i}"
+    b laughing @ laughing_talk "{i}We’re alike in the light, what’s not to like{/i}"
 
     "He had chimed in instantly, without missing a beat. Perfectly on brand."
 
@@ -1051,7 +1059,9 @@ label chapter_1_b:
     herself to some light beatboxing and body percussion while the other two had their 
     fun."
 
-    show fyorra smug with dissolve_f
+    show blake neutral
+    show fyorra smug 
+    with dissolve_f
     "And they were off down the sidewalk, singing to the street and prancing to the beat 
     like the silly handful of fearless fools they were." 
 
@@ -1069,19 +1079,19 @@ label chapter_1_b:
 
     t neutral @ neutral_talk "Ah, yes. We’ve got similar divisions in band and orchestra."
 
-    b "…Actually, I was considering trying for one of the auditioned choirs next year."
+    b worried @ worried_talk "…Actually, I was considering trying for one of the auditioned choirs next year."
 
     nn "What?"
 
     # [Sprite: mock offended.]
     f stern @ stern_talk "Traitor!"
 
-    b "Come on, I {i}am{/i} a music major! That’d be good to have on my file in senior year."
+    b angry @ angry_talk "Come on, I {i}am{/i} a music major! That’d be good to have on my file in senior year."
 
     show fyorra happy with dissolve_f
     nn "Pff, we’re teasing. Go for it if you want! Forget we said anything."
 
-    b "Eh, to be honest, if I had my way, I’d rather do one of the a cappella groups. 
+    b worried @ gesture worried_talk "Eh, to be honest, if I had my way, I’d rather do one of the a cappella groups. 
     Unfortunately they’re all—"
 
     nn "All student-run, yeah."
@@ -1089,10 +1099,11 @@ label chapter_1_b:
     f neutral @ neutral_talk "Hey, I say don’t let that stop you. If you have fun, who cares if you get a 
     grade?"
 
-    b "My sanity, for being in too many performing groups at once?"
+    b amused @ amused_talk "My sanity, for being in too many performing groups at once?"
 
     f happy @ happy_talk "Ha, fair."
 
+    show blake neutral with dissolve_f
     nn "Hey, Tansei, how about you? Still doing orchestra?"
 
     show tansei worried with dissolve_f
@@ -1114,23 +1125,24 @@ label chapter_1_b:
 
     "She shot a teasing look at Blake as she said it."
 
-    b "Look, I don’t know who {i}wouldn’t{/i} fall in love at first sight watching CDC. I swear, 
+    b stern @ stern_talk "Look, I don’t know who {i}wouldn’t{/i} fall in love at first sight watching CDC. I swear, 
     the rest of the audience is lying to themselves."
 
     # [Sprite: Tansei dips her head, shy again.]
 
     t neutral @ neutral_talk "You don’t need to keep telling this story."
 
-    b "I asked you out because you looked like goddamn Joy Incarnate up on that stage, 
+    b angry_talk "I asked you out because you looked like goddamn Joy Incarnate up on that stage, 
     yeah? And I haven’t regretted it for a minute."
 
-    b "I’m the luckiest person alive to have someone as beautiful as you. And I want you 
+    b turning @ turning_talk "I’m the luckiest person alive to have someone as beautiful as you. And I want you 
     to never stop doing what makes you happy."
 
     show tansei happy with dissolve_f
 
     "Tansei smiled shyly, as best Nanneyo could tell through the onka’s fringe."
 
+    show blake neutral with dissolve_f
     f surprised @ surprised_talk "Hey, have we picked a place to eat yet? Are we just walking until we see 
     something?"
 
@@ -1142,7 +1154,7 @@ label chapter_1_b:
 
     f stern @ stern_talk "...Nan, {i}language{/i}, please—"
 
-    b "Oooh, Kathleen’s Corner! Downtown, kind of near our hotel? {i}Really{/i} good omelets."
+    b happy @ happy_talk "Oooh, Kathleen’s Corner! Downtown, kind of near our hotel? {i}Really{/i} good omelets."
 
     show fyorra neutral with dissolve_f
     nn "Oh, that sounds great! That’s perfect. Are we all in favor?"

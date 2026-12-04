@@ -1009,30 +1009,32 @@ label chapter_2_b:
     # [Sprites: Blake and Tansei appear. Blake is beaming.]
 
     show tansei neutral at leftish_2_h
-    show blake at rightish_2_h
+    show blake happy at rightish_2_h
     with dissolve
 
     # "After a moment, they noticed their new companion."
 
-    b "Hey hey hey, there’s the roomie!"
+    b @ happy_talk "Hey hey hey, there’s the roomie!"
 
     no "That’s my title now, huh?"
 
-    show blake at rightish_2 with MoveTransition(0.2, time_warp=_warper.ease)
+    show blake laughing at rightish_2 with MoveTransition(0.2, time_warp=_warper.ease)
 
     "But Blake was already bouncing down to ground level, arms already wide for a trademark 
     embrace."
 
+    show blake neutral with dissolve_f
     "A bit embarrassing, but Noah couldn’t not accept with a smile."
 
     show tansei neutral at leftish_2 with ease
 
     no "Well, someone’s excited to start the new term."
 
-    b "Why you gotta make that sound like it’s weird? It’s good to be back."
+    b angry @ angry_talk "Why you gotta make that sound like it’s weird? It’s good to be back."
 
     no "Yeah, yeah, I agree."
 
+    show blake neutral with dissolve_f
     no "Hey, Tani."
 
     t happy @ happy_talk "Hey, Noah."
@@ -1054,7 +1056,7 @@ label chapter_2_b:
     do."
 
     show tansei neutral with dissolve_f
-    b "Careful talkin’ like that, you’re letting me off easy."
+    b amused @ amused_talk "Careful talkin’ like that, you’re letting me off easy."
 
     no "Fine, fine. I’ll get myself a cuppa and watch you two work, if that’s how you like 
     it."
@@ -1066,12 +1068,14 @@ label chapter_2_b:
     t happy @ happy_talk "Alright, compromise. We’ll {i}all{/i} take a caffeine break, and then {i}all{/i} help with my 
     room. {i}Prekessai?{/i}"
 
+    show blake neutral with dissolve_f
     "Noah and Blake nodded in agreement."
 
     no "{i}Prekessa.{/i}" (multiple=2)
-
+    show blake neutral_talk
     b "{i}Prekessa.{/i}" (multiple=2)
-
+    show blake neutral with dissolve_f
+    
     "It was decided. After a cursory checking of everyone’s pockets for their essentials, 
     the group left their room behind and was on their way down the hall."
 
@@ -1079,11 +1083,11 @@ label chapter_2_b:
 
     show bg blake_noah_hall with dissolve
 
-    b "So how were the freshmen?"
+    b @ neutral_talk "So how were the freshmen?"
 
     no "Alright. Not much to report, they all seemed like good kids."
 
-    b "You say that like they’re not basically the same age as you."
+    b stern @ stern_talk "You say that like they’re not basically the same age as you."
 
     no "Okay, okay, {i}good young adults,{/i} better?"
 
@@ -1096,7 +1100,7 @@ label chapter_2_b:
 
     no "There, see? It’s not a weird way to think."
 
-    b "Kids, shmids, whatever."
+    b @ stern_talk "Kids, shmids, whatever."
 
     # [background changes to campus walkway]
 
@@ -1106,26 +1110,27 @@ label chapter_2_b:
     no "My group kind of split in half early on in the trip. Sort of a letdown they weren’t 
     commingling more, but I guess it’s only natural for people to clique up."
 
-    b "Aw, yeah, that’s a bummer, but I can see it."
+    b worried @ worried_talk "Aw, yeah, that’s a bummer, but I can see it."
 
     t neutral @ neutral_talk "Anyone leave an impression on you? Any friends you think might last?"
 
+    show blake neutral with dissolve_f
     no "Well, I don’t know about friends, but the most interesting one was definitely the 
     Jorgoan. Wasn’t expecting to get one in my group."
 
     "There was a pause."
 
-    b "Something wrong with there being a Jorgoan in your group?"
+    b stern @ stern_talk "Something wrong with there being a Jorgoan in your group?"
 
     no "No, no, nothing like that! It just struck me, is all. What with them being a 
     minority, and with such a…{nw=0.5}"
     extend " y’know, unique background."
 
-    b "Alright, that’s fair. Avikran, Imperial, or secessionist?"
+    b neutral @ neutral_talk "Alright, that’s fair. Avikran, Imperial, or secessionist?"
 
     no "Oh, got to have been Avikran. Her Standard was too good for her to be new here."
 
-    b "Oof. Gotta be a hell of a backstory."
+    b worried @ worried_talk "Oof. Gotta be a hell of a backstory."
 
     no "Wasn’t my place to pry, but yeah, there’s a tale there."
 
@@ -1137,20 +1142,23 @@ label chapter_2_b:
 
     t @ neutral_talk "You can say ‘Those teeth’ll scare you,’ it’s okay. We’re all thinking it."
 
-    b "Tansei!"
+    b angry @ angry_talk "Tansei!"
 
     t stern @ stern_talk "What? It’s true."
 
     no "No, no, I get it. There’s so much more to Jorgoans than scary teeth, and it was my 
     job to look past that and be welcoming. Like, there’s tragedy there."
 
-    show tansei neutral with dissolve_f
+    show blake neutral
+    show tansei neutral
+    with dissolve_f
 
     no "She’s as eager to be here as anyone. Maybe even more than most."
 
     no "Ooh, right. And she said she has no music background, but wants to start. To learn 
     entirely from scratch."
 
+    show blake
     "Blake’s eyes lit up immediately. {i}Bingo.{/i}"
 
     b "{cps=*1.5}Like, from scratch, from scratch? Like I should get her on a recorder book for third 

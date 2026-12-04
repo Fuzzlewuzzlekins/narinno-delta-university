@@ -35,11 +35,28 @@ define t_nvl = Character("Tansei", kind=nvl, who_color=character_colors["Tansei"
 # Declare main character sprites.
 
 image ash = "sprites/ash_temp.png"
-image blake = Placeholder("boy")
+# image blake = Placeholder("boy")
 # image fyorra = "sprites/fyorra_temp.png"
 # image luziim = Placeholder("girl")
 image nyarokhu = Placeholder("boy")
 image rohal = "sprites/rohal_temp.png"
+
+# Blake sprites: layered image
+layeredimage blake:
+    attribute base default
+    attribute gesture:
+        "blake_arm1"
+    attribute arm default:
+        "blake_arm2" when not gesture
+    attribute head1 default:
+        when (neutral or neutral_talk or worried or worried_talk or happy or happy_talk or angry or angry_talk)
+    attribute head2 default:
+        when (turning or turning_talk or amused or amused_talk or laughing or laughing_talk or stern or stern_talk)
+    group face auto:
+        attribute neutral default
+    group pin auto:
+        attribute progress default
+    
 
 # Fyorra sprites: layered image
 layeredimage fyorra:
@@ -395,7 +412,9 @@ label start:
     # jump chapter_0_b
     # jump chapter_1
     # jump photoop
-    # jump chapter_1_b
+    jump chapter_1_b
+    # jump ch1_brunch
     # jump chapter_2
+    # jump chapter_2_b
     # jump nvl_monologue_test
-    jump chapter_3
+    # jump chapter_3
