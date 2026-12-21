@@ -235,6 +235,7 @@ image bg starport_station = "backgrounds/bg_starport_station.png"
 image bg monorail = "backgrounds/bg_monorail.png"
 image bg school_station = "backgrounds/bg_school_station.png"
 image bg school_exterior = "backgrounds/bg_school_exterior.png"
+image bg school_exterior_signs = "backgrounds/bg_school_exterior_signs.png"
 
 # Declare (default) narrative flags here.
 default pov_character = "Kim"
@@ -412,9 +413,9 @@ label start:
     # jump chapter_0_b
     # jump chapter_1
     # jump photoop
-    jump chapter_1_b
+    # jump chapter_1_b
     # jump ch1_brunch
     # jump chapter_2
-    # jump chapter_2_b
+    jump chapter_2_b
     # jump nvl_monologue_test
     # jump chapter_3

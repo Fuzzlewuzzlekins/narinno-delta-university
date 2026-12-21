@@ -1,6 +1,6 @@
 # Start out by setting up character sprites and backgrounds.
-# define frame_rate = 10.0
-define frame_rate = 8.0
+define frame_rate = 10.0
+# define frame_rate = 8.0
 define anim_speed = 1.0 / frame_rate
 
 image testbg = "testgamebg.png"
@@ -160,8 +160,44 @@ image mg_tansei r_idle_tails:
     repeat
 image mg_tansei r_idle = Composite((200,300), (0,0), "mg_tansei r_idle_tails", (0,0), "sprites/minigame/tansei_right_idle_base.png")
 
-image mg_kim f_walk = "sprites/minigame/kim_front_idle.png"
-image mg_kim b_walk = "sprites/minigame/kim_back_idle.png"
+# image mg_kim f_walk = "sprites/minigame/kim_front_idle.png"
+image mg_kim f_walk:
+    "sprites/minigame/kim_front_walk1.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk2.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk3.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk4.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk5.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk6.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk7.png"
+    pause anim_speed
+    "sprites/minigame/kim_front_walk8.png"
+    pause anim_speed
+    repeat
+# image mg_kim b_walk = "sprites/minigame/kim_back_idle.png"
+image mg_kim b_walk:
+    "sprites/minigame/kim_back_walk1.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk2.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk3.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk4.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk5.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk6.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk7.png"
+    pause anim_speed
+    "sprites/minigame/kim_back_walk8.png"
+    pause anim_speed
+    repeat
 image mg_kim l_walk = "sprites/minigame/kim_left_idle.png"
 image mg_kim r_walk = "sprites/minigame/kim_right_idle.png"
 

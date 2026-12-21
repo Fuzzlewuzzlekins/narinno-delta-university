@@ -752,7 +752,7 @@ label testytest:
     # [Background: the campus main entrance. A stonework sign reading "Narinno Delta 
     # University: Kimmings" is prominent in the foreground. In the background is a roundabout with some buildings visible.]
 
-    show bg school_exterior with dissolve
+    show bg school_exterior_signs with dissolve
 
     "The apparent \“main entrance\” of the campus was visually obvious, but Kim’s eyes only 
     lingered on the school sign for a moment; the bustle up ahead was much more eye-catching."
