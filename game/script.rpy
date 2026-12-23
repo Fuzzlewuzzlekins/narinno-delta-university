@@ -49,9 +49,9 @@ layeredimage blake:
     attribute arm default:
         "blake_arm2" when not gesture
     attribute head1 default:
-        when (neutral or neutral_talk or worried or worried_talk or happy or happy_talk or angry or angry_talk)
+        when (neutral or neutral_talk or worried or worried_talk or happy or happy_talk or angry or angry_talk or surprised or surprised_talk)
     attribute head2 default:
-        when (turning or turning_talk or amused or amused_talk or laughing or laughing_talk or stern or stern_talk)
+        when (turning or turning_talk or amused or amused_talk or laughing or laughing_talk or stern or stern_talk or thinking or thinking_talk)
     group face auto:
         attribute neutral default
     group pin auto:
@@ -408,7 +408,7 @@ label start:
     # jump outline
     # jump chapter_0
     # jump quickstart
-    # jump testytest
+    jump testytest
     # jump hi_nan
     # jump chapter_0_b
     # jump chapter_1
@@ -416,6 +416,6 @@ label start:
     # jump chapter_1_b
     # jump ch1_brunch
     # jump chapter_2
-    jump chapter_2_b
+    # jump chapter_2_b
     # jump nvl_monologue_test
     # jump chapter_3

@@ -42,8 +42,6 @@ image mg_kim b_idle = "sprites/minigame/kim_back_idle.png"
 image mg_kim l_idle = "sprites/minigame/kim_left_idle.png"
 image mg_kim r_idle = "sprites/minigame/kim_right_idle.png"
 
-# image mg_nakoa f_idle = "sprites/minigame/nakoa_front_idle.png"
-# image mg_nakoa b_idle = "sprites/minigame/nakoa_back_idle.png"
 image mg_nakoa f_b_idle_tails:
     "sprites/minigame/nakoa_front_back_idle_tails1.png"
     pause anim_speed
@@ -64,7 +62,6 @@ image mg_nakoa f_b_idle_tails:
     repeat
 image mg_nakoa f_idle = Composite((200,300), (0,0), "mg_nakoa f_b_idle_tails", (0,0), "sprites/minigame/nakoa_front_idle_base.png")
 image mg_nakoa b_idle = Composite((200,300), (0,0), "sprites/minigame/nakoa_back_idle_base.png", (0,0), "mg_nakoa f_b_idle_tails")
-# image mg_nakoa l_idle = "sprites/minigame/nakoa_left_idle.png"
 image mg_nakoa l_idle_tails:
     "sprites/minigame/nakoa_left_idle_tails1.png"
     pause anim_speed
@@ -84,7 +81,6 @@ image mg_nakoa l_idle_tails:
     pause anim_speed
     repeat
 image mg_nakoa l_idle = Composite((200,300), (0,0), "mg_nakoa l_idle_tails", (0,0), "sprites/minigame/nakoa_left_idle_base.png")
-# image mg_nakoa r_idle = "sprites/minigame/nakoa_right_idle.png"
 image mg_nakoa r_idle_tails:
     "sprites/minigame/nakoa_right_idle_tails1.png"
     pause anim_speed
@@ -105,8 +101,6 @@ image mg_nakoa r_idle_tails:
     repeat
 image mg_nakoa r_idle = Composite((200,300), (0,0), "mg_nakoa r_idle_tails", (0,0), "sprites/minigame/nakoa_right_idle_base.png")
 
-# image mg_tansei f_idle = "sprites/minigame/tansei_front_idle.png"
-# image mg_tansei b_idle = "sprites/minigame/tansei_back_idle.png"
 image mg_tansei f_b_idle_tails:
     "sprites/minigame/tansei_front_back_idle_tails1.png"
     pause anim_speed
@@ -127,7 +121,6 @@ image mg_tansei f_b_idle_tails:
     repeat
 image mg_tansei f_idle = Composite((200,300), (0,0), "mg_tansei f_b_idle_tails", (0,0), "sprites/minigame/tansei_front_idle_base.png")
 image mg_tansei b_idle = Composite((200,300), (0,0), "sprites/minigame/tansei_back_idle_base.png", (0,0), "mg_tansei f_b_idle_tails")
-# image mg_tansei l_idle = "sprites/minigame/tansei_left_idle.png"
 image mg_tansei l_idle_tails:
     "sprites/minigame/tansei_left_idle_tails1.png"
     alpha 1.0
@@ -143,7 +136,6 @@ image mg_tansei l_idle_tails:
     pause anim_speed * 4
     repeat
 image mg_tansei l_idle = Composite((200,300), (0,0), "mg_tansei l_idle_tails", (0,0), "sprites/minigame/tansei_left_idle_base.png")
-# image mg_tansei r_idle = "sprites/minigame/tansei_right_idle.png"
 image mg_tansei r_idle_tails:
     "sprites/minigame/tansei_right_idle_tails1.png"
     alpha 1.0
@@ -160,7 +152,6 @@ image mg_tansei r_idle_tails:
     repeat
 image mg_tansei r_idle = Composite((200,300), (0,0), "mg_tansei r_idle_tails", (0,0), "sprites/minigame/tansei_right_idle_base.png")
 
-# image mg_kim f_walk = "sprites/minigame/kim_front_idle.png"
 image mg_kim f_walk:
     "sprites/minigame/kim_front_walk1.png"
     pause anim_speed
@@ -179,7 +170,6 @@ image mg_kim f_walk:
     "sprites/minigame/kim_front_walk8.png"
     pause anim_speed
     repeat
-# image mg_kim b_walk = "sprites/minigame/kim_back_idle.png"
 image mg_kim b_walk:
     "sprites/minigame/kim_back_walk1.png"
     pause anim_speed
@@ -198,10 +188,43 @@ image mg_kim b_walk:
     "sprites/minigame/kim_back_walk8.png"
     pause anim_speed
     repeat
-image mg_kim l_walk = "sprites/minigame/kim_left_idle.png"
-image mg_kim r_walk = "sprites/minigame/kim_right_idle.png"
+image mg_kim l_walk:
+    "sprites/minigame/kim_left_walk1.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk2.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk3.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk4.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk5.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk6.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk7.png"
+    pause anim_speed
+    "sprites/minigame/kim_left_walk8.png"
+    pause anim_speed
+    repeat
+image mg_kim r_walk:
+    "sprites/minigame/kim_right_walk1.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk2.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk3.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk4.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk5.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk6.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk7.png"
+    pause anim_speed
+    "sprites/minigame/kim_right_walk8.png"
+    pause anim_speed
+    repeat
 
-# image mg_nakoa f_walk = "sprites/minigame/nakoa_front_idle.png"
 image mg_nakoa f_walk:
     "sprites/minigame/nakoa_front_walk1.png"
     pause anim_speed
@@ -224,7 +247,6 @@ image mg_nakoa b_walk = "sprites/minigame/nakoa_back_idle.png"
 image mg_nakoa l_walk = "sprites/minigame/nakoa_left_idle.png"
 image mg_nakoa r_walk = "sprites/minigame/nakoa_right_idle.png"
 
-# image mg_tansei f_walk = "sprites/minigame/tansei_front_idle.png"
 image mg_tansei f_walk:
     "sprites/minigame/tansei_front_walk1.png"
     pause anim_speed
@@ -248,33 +270,6 @@ image mg_tansei l_walk = "sprites/minigame/tansei_left_idle.png"
 image mg_tansei r_walk = "sprites/minigame/tansei_right_idle.png"
 
 image goal = Solid("#ff0000", xsize=100, ysize=100)
-
-# Not used in minigame, just as a test
-image dummy patrol:
-    pos (800, 300)
-    parallel:
-        "dummy f_walk"
-    parallel:
-        linear 3.0 ypos 800
-    pass
-    "dummy f_idle"
-    pause 2.0
-    parallel:
-        "dummy b_walk"
-    parallel:
-        linear 3.0 ypos 300
-    pass
-    "dummy b_idle"
-    pause 2.0
-    repeat
-
-# Unused
-screen popup_frame(who, what):
-    window:
-        has vbox
-
-        spacing 10
-        text what id "what"
     
 # Start of the minigame code.
 # Based off of Pong (from Ren'Py tutorial) and Appearing (from Ren'Py docs).

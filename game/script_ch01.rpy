@@ -1079,7 +1079,7 @@ label ch1_brunch:
 
     t neutral @ neutral_talk "Ah, yes. We’ve got similar divisions in band and orchestra."
 
-    b worried @ worried_talk "…Actually, I was considering trying for one of the auditioned choirs next year."
+    b thinking @ thinking_talk "…Actually, I was considering trying for one of the auditioned choirs next year."
 
     nn "What?"
 
@@ -1091,7 +1091,7 @@ label ch1_brunch:
     show fyorra happy with dissolve_f
     nn "Pff, we’re teasing. Go for it if you want! Forget we said anything."
 
-    b worried @ gesture worried_talk "Eh, to be honest, if I had my way, I’d rather do one of the a cappella groups. 
+    b thinking @ gesture thinking_talk "Eh, to be honest, if I had my way, I’d rather do one of the a cappella groups. 
     Unfortunately they’re all—"
 
     nn "All student-run, yeah."
